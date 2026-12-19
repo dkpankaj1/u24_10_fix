@@ -1,5 +1,5 @@
 curl -fsSL https://raw.githubusercontent.com/dkpankaj1/u24_10_fix/main/install.sh | sudo bash
-or
+### or
 # Download repository ZIP
 curl -fL https://github.com/dkpankaj1/u24_10_fix/archive/refs/heads/main.zip -o u24_10_fix.zip
 
